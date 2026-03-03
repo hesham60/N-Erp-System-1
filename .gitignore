@@ -1,0 +1,27 @@
+# Ignore Maven/Java build output
+**/target/
+**/out/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDEs
+/.idea/
+/.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation and Setup Scripts
+ARCHITECTURE-COMPLIANCE-REPORT.md
+ARCHITECTURE-RULES.md
+README-ARCHITECTURE-UPDATES.md
+erp-security/src/main/resources/admin-setup.sql
+erp-security/src/main/resources/db-indexes.sql
+
+# Markdown files
+*.md
